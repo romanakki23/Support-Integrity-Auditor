@@ -1,10 +1,6 @@
 
-## 🚀 Live Demo
+## Live Demo
 https://support-integrity-auditorgit-nrro8npghlfas3afptkdxy.streamlit.app/
-
-> **MARS Open Projects 2026 **  
-> AI-Powered Detection of Priority Mismatches in CRM Support Tickets
-
 ---
 ## Quick Navigation
 
@@ -12,23 +8,23 @@ Overview • Problem Statement • Dataset • Architecture • Usage • Evalua
 
 ---
 
-## 🎯 Overview
+## Overview
 
 Support Integrity Auditor (SIA) is an AI-driven system that identifies inconsistencies between assigned ticket priorities and the actual severity of customer support issues, helping organizations detect overlooked critical incidents and unnecessary escalations.
 
 ### Mismatch Categories
 
-🔴 Hidden Crisis
+### Hidden Crisis
 Critical incidents incorrectly assigned Low or Medium priority.
 
-🟡 False Alarm
+### False Alarm
 Low-impact tickets incorrectly escalated to High or Critical priority.
 
 **Key Innovation:** No pre-labeled mismatch data exists. SIA bootstraps its own supervision signal using **self-supervised pseudo-label generation** from 3 independent severity signals, then trains a fine-tuned **DeBERTa-v3-small** classifier on the generated labels.
 
 ---
 
-## 🔴 Problem Statement
+## Problem Statement
 
 In enterprise CRM ecosystems, manual ticket triage suffers from:
 - **Agent fatigue bias** — tired agents mislabel severity
@@ -42,7 +38,7 @@ Existing rule-based systems fail on:
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 ```text
@@ -158,7 +154,7 @@ Existing rule-based systems fail on:
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 **Source:** [Customer Support Tickets CRM Dataset](https://kaggle.com/datasets/ajverse/customersupport-tickets-crm-dataset/data)
 
@@ -177,7 +173,7 @@ Existing rule-based systems fail on:
 
 ---
 
-## 🚀 Installation
+## Installation
 
 ### Prerequisites
 - Python 3.10+
@@ -204,7 +200,7 @@ pip install -r requirements.txt
 
 ---
 
-## 💻 Usage
+## Usage
 
 ### Run Streamlit App (No training required — uses synthetic data)
 
@@ -258,7 +254,7 @@ pytest tests/ --cov=src --cov-report=html
 
 ---
 
-## 🔬 Training Pipeline
+## Training Pipeline
 
 The `train_pipeline.py` executes 7 stages:
 
@@ -272,7 +268,7 @@ The `train_pipeline.py` executes 7 stages:
 
 ---
 
-## 📈 Evaluation Results
+## Evaluation Results
 
 | Metric | Baseline (TF-IDF+LR) | Advanced (DeBERTa) | Target |
 |--------|---------------------|-------------------|--------|
@@ -286,7 +282,7 @@ The `train_pipeline.py` executes 7 stages:
 
 ---
 
-## 🧪 Pseudo-Label Generation
+## Pseudo-Label Generation
 
 ### Signal Fusion Strategy
 
@@ -322,7 +318,7 @@ Final Score(level) =
 
 ---
 
-## 📊 Ablation Study
+## Ablation Study
 
 | Signal Pair | Agreement Rate |
 |-------------|----------------|
@@ -343,7 +339,7 @@ Final Score(level) =
 
 ---
 
-## 📋 Evidence Dossier
+## Evidence Dossier
 
 Every mismatch ticket produces a structured, grounded dossier:
 
@@ -385,7 +381,7 @@ Every mismatch ticket produces a structured, grounded dossier:
 
 ---
 
-## 🐳 Deployment
+## Deployment
 
 ### Local
 ```bash
@@ -426,7 +422,7 @@ docker-compose --profile train up sia-train
 
 ---
 
-## 📊 Dashboard
+## Dashboard
 
 The Streamlit app includes 4 pages:
 
@@ -439,7 +435,7 @@ The Streamlit app includes 4 pages:
 
 ---
 
-## 🔮 Future Improvements
+## Future Improvements
 
 1. **LLM Zero-Shot Signal** — Add Mistral-7B-Instruct as Signal D for even richer severity inference
 2. **LoRA Fine-tuning** — Apply LoRA adapters to reduce DeBERTa parameter count by 90%
@@ -451,7 +447,7 @@ The Streamlit app includes 4 pages:
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 SIA/
