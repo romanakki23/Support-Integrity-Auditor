@@ -1,6 +1,6 @@
 
 ## 🚀 Live Demo
-[[Click here to open SIA App](YOUR_STREAMLIT_URL)# 🔍 Support Integrity Auditor (SIA)](https://support-integrity-auditorgit-nrro8npghlfas3afptkdxy.streamlit.app/)
+https://support-integrity-auditorgit-nrro8npghlfas3afptkdxy.streamlit.app/
 
 > **MARS Open Projects 2026 **  
 > AI-Powered Detection of Priority Mismatches in CRM Support Tickets
